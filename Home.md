@@ -5,5 +5,5 @@ This repository contains material related to the GoMexSI workshop 3-5 Dec 2014 a
 
 * [[Participants]]
 * [[Agenda]]
-* [[Workshop Prep]]
+* [[Workshop Prep|prep]]
 
