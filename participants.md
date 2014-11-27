@@ -6,5 +6,5 @@ Onsite participants for 3-5 Dec Workshop:
 | Jorrit Poelen | [@jhpoelen] (https://github.com/jhpoelen), http://globalbioticinteractions.org
 | Theresa Mitchell | 
 | Tracy Weatherall | 
-| Kalen Rice | [@krice22](https://github.com/krice22)
+| Kalen Rice | [@krice22] (https://github.com/krice22)
 | Cai Xiaopeng | 
