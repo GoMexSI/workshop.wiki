@@ -1,4 +1,4 @@
-This is the (tentative) agenda for 3-4 Dec 2014 Workshop:
+This is the (tentative) agenda for 3-5 Dec 2014 Workshop:
 
 ```
 Wed Dec 3, 2014
