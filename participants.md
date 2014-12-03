@@ -7,4 +7,4 @@ Onsite participants for 3-5 Dec Workshop:
 | Theresa Mitchell | [@tmitchell1] (https://github.com/tmitchell1)
 | Tracy Weatherall | 
 | Kalen Rice | [@krice22] (https://github.com/krice22)
-| Cai Xiaopeng | 
+| Cai Xiaopeng | [@DupontCai](https://github.com/DupontCai)
