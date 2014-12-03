@@ -22,6 +22,8 @@ Attendees: Kalen Rice until 2:50
 ####Thu Dec 4, 2014
 location: 3rd floor conference room at CCS
 
+Dupont has class from 1400-1500
+
 **08:00-09:00** Jim / Jorrit discussion
 
 **09:00-10:20** Retrospective; Overview of GloBI Data Integration Process
