@@ -3,6 +3,8 @@ This is the (tentative) agenda for 3-5 Dec 2014 Workshop:
 ####Wed Dec 3, 2014
 location (tent): 2nd floor conference at NRC building
 
+Attendees: Kalen Rice until 2:50
+
 **08:00-09:00** Jim / Jorrit discussion
 
 **09:00-10:50** Introductions; Logistics; Install Software, Setup Computers
