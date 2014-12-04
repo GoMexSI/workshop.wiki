@@ -15,7 +15,7 @@ head(prey)
 ```
 
 ### create a heat map (advanced)
-This recreates a version of figure 4a from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005).
+This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005).
 
 ```R
 # rasterize locations, retrieve stats for bounding boxes, plot graphs
