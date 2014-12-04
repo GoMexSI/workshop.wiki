@@ -43,13 +43,13 @@ Dupont has class from 1400-1500
 ####Fri Dec 5, 2014
 location: 3rd floor conference room at CCS
 
+Dupont not able to attend
 Tracy not able to attend
 Kalen not able to attend
 
-**09:00-09:50** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI
+**08:00-09:50** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
 
 **10:00-10:50** Looking ahead: what can we do to make it easier to share interaction data?
 
 **11:00-11:50** Recap; Finish 
-Workshop V - (Advanced) Update existing GoMexSI data using GloBI
 
