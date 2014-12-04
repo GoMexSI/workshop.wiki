@@ -19,6 +19,6 @@ This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.or
 
 ```R
 # download R script and execute it
-source('https://gist.githubusercontent.com/jhpoelen/cbcce87fbd785cc8a1a/raw/ad757ce57d0391ccb7a7c18cfb3d9cede2dc144a/createDistributionMap.R')
+source('https://raw.githubusercontent.com/cmungall/eol-globi-paper/master/figures-orig/createDistributionMaps.R?token=ABCNyFFJepU1YlJfguD9oI6-uXNse6dJks5UiiH3wA%3D%3D')
 ```
 
