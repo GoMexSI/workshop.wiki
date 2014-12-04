@@ -22,7 +22,7 @@ Attendees: Kalen Rice until 2:50
 ####Thu Dec 4, 2014
 location: 3rd floor conference room at CCS
 
-Dupont has class from 1400-1500
+Dupont has class from 1330-1500
 
 **08:00-09:00** Jim / Jorrit discussion
 
@@ -30,9 +30,9 @@ Dupont has class from 1400-1500
 
 **10:10-11:00** Workshop II - Explore GoMexSI datasets in GloBI using Cypher 
 
-**11:10-12:00** Workshop III - Explore GloBI using R and rglobi
+**11:10-12:10** Workshop III - Explore GloBI using R and rglobi
 
-**13:00-13:50** Workshop IV - Github; (Add new GoMexSI data)
+**13:30-13:50** Workshop IV - Github; (Add new GoMexSI data)
 
 **14:00-15:30** Workshop V - Reproduce figure 4a from Poelen et al. 2014
 
@@ -47,7 +47,9 @@ Dupont not able to attend
 Tracy not able to attend
 Kalen not able to attend
 
-**08:00-09:50** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
+**08:00-09:00** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
+
+**09:00-09:50** Reed Hewitt talks about GoMexSI webpage
 
 **10:00-10:50** Looking ahead: what can we do to make it easier to share interaction data?
 
