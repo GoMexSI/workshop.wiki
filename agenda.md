@@ -40,6 +40,7 @@ Dupont has class from 1400-1500
 location: 3rd floor conference room at CCS
 
 Tracy not able to attend
+Kalen not able to attend
 
 **09:00-09:50** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI
 
