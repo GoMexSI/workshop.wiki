@@ -1,4 +1,6 @@
-This query returns the first ten studies of GoMexSI 
+This pages contains example of cypher queries that are commonly used by the GoMexSI team to explore GoMexSI data using GloBI.
+
+### returns the first ten studies of GoMexSI 
 ```
 START study = node:studies('*:*')
 Where study.source='http://gomexsi.tamucc.edu'
