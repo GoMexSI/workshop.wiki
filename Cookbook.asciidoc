@@ -1,1 +1,0 @@
-This page describes how the GoMexSI team extracts species interaction data.
