@@ -17,8 +17,4 @@ head(prey)
 ### create a heat map (advanced)
 This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005).
 
-```R
-# download R script and execute it
-source('https://raw.githubusercontent.com/cmungall/eol-globi-paper/master/figures-orig/createDistributionMaps.R?token=ABCNyFFJepU1YlJfguD9oI6-uXNse6dJks5UiiH3wA%3D%3D')
-```
-
+To be added.
