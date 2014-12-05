@@ -24,7 +24,7 @@ install.packages('devtools')
 devtools::source_gist('cbcce87fbd785cc8a1ae')
 ```
 
-take a while to run the script and the output should look something like:
+takes a while to run the script (~minutes) and the output should look something like:
 ```
 retrieving [http://api.globalbioticinteractions.org/spatialInfo?type=csv&bbox=12.5,-82.5,22.5,-72.5]... done.
 retrieving [http://api.globalbioticinteractions.org/spatialInfo?type=csv&bbox=162.5,-82.5,172.5,-72.5]... done.
