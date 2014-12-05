@@ -44,13 +44,14 @@ Dupont has class from 1330-1500
 location: 3rd floor conference room at CCS
 
 Dupont not able to attend
+
 Tracy not able to attend
+
 Kalen not able to attend
 
+**09:00-10:30** Reed Hewitt and discussion about GoMexSI webpage
 
-**09:00-09:50** Reed Hewitt talks about GoMexSI webpage
-
-**10:00-12:00** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
+**10:45-12:00** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
 
 **12:00-12:30** Looking ahead: what can we do to make it easier to share interaction data?
 
