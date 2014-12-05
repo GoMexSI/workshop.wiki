@@ -15,6 +15,12 @@ head(prey)
 ```
 
 ### create a heat map (advanced)
-This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005).
+This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005) using a the R script [createDistributionMaps.R](https://gist.github.com/jhpoelen/cbcce87fbd785cc8a1ae).
 
-To be added.
+```R
+# ensure to install 
+install.packages('devtools')
+# trick to download and source the referenced gist at: https://gist.github.com/jhpoelen/cbcce87fbd785cc8a1ae 
+devtools::source_gist('cbcce87fbd785cc8a1ae')
+```
+
