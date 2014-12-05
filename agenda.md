@@ -51,7 +51,7 @@ Kalen not able to attend
 
 **09:00-11:00** Reed Hewitt and discussion about GoMexSI webpage
 
-**11:10-12:00** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
+**11:10-12:30** Review and Questions; provide additional examples on how to add / update and query GoMexSI data in GloBI Workshop VI - (Advanced) Update existing GoMexSI data using GloBI
 
 **12:00-12:30** Looking ahead: what can we do to make it easier to share interaction data?
 
