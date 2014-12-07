@@ -17,4 +17,4 @@ RETURN study.title, study.externalId?
 ```
 
 ### more examples
-Please go to [GloBI Cypher Wiki](https://github.com/eol-globi-data/wiki/cypher), visit [Neo4j GloBI gist page](http://gist.neo4j.org/?192f1e8af5723d3d73c5) or simply google "neo4j cypher" to learn more.
+Please go to [GloBI Cypher Wiki](https://github.com/jhpoelen/eol-globi-data/wiki/cypher), visit [Neo4j GloBI gist page](http://gist.neo4j.org/?192f1e8af5723d3d73c5) or simply google "neo4j cypher" to learn more.
