@@ -11,3 +11,5 @@ This repository contains material related to the GoMexSI workshop 3-5 Dec 2014 a
 * [[Agenda]]
 * [[Workshop Prep|prep]]
 * [[Cookbook]]
+* [[R scripts]]
+* [[Cypher queries]]
