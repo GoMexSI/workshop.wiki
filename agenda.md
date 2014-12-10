@@ -1,4 +1,4 @@
-This is the (tentative) agenda for 3-5 Dec 2014 Workshop:
+This was the agenda for 3-5 Dec 2014 Workshop:
 
 ####Wed Dec 3, 2014
 location (tent): 2nd floor conference at NRC building
