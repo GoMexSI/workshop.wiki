@@ -8,3 +8,5 @@ Onsite participants for 3-5 Dec Workshop:
 | Tracy Weatherall | [@tweatherall] (https://github.com/tweatherall)
 | Kalen Rice | [@krice22] (https://github.com/krice22)
 | Cai Xiaopeng | [@DupontCai](https://github.com/DupontCai)
+
+![participants](https://raw.githubusercontent.com/GoMexSI/workshop/master/tamuccWorkshopDec2014.jpg)
