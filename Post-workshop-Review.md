@@ -43,7 +43,7 @@ Tracy: no changes, workshop didn't really apply to my daily work
 
 Jorrit: separated the GoMexSI data into a separate GitHub repository; have to spent less time on managing GoMexSI data ; ) . Realized that having an (automated) Import Report is useful. 
 
-####What would you change a future similar workshop?
+####What would you change for a future/similar workshop?
 
 Dupont: I'd like to have a more hands-on workshop covering rglobi, R, and other ways to explore the interaction data. Just like online class, record a video/ screencapture of the lecture. Wiki is not enough.
 
