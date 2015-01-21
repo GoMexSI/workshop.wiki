@@ -13,7 +13,8 @@ Remote, Jorrit will initiate a Skype call to Jim / May.
 6. discussion (15 mins)
 
 ### Notes
-What did you learn from the workshop?
+
+####What did you learn from the workshop?
 
 Dupont: learned about rglobi to explore and analysis species interaction data; 
 
@@ -27,7 +28,7 @@ Jim: realized I need to allocate more time to use R and/or Cypher to explore dat
 
 Jorrit: take quite some time to go over rglobi, GitHub, Cypher with biology audience
 
-What did you changed after the workshop?
+####What did you changed after the workshop?
 
 Kalen: added the number of vertices in the shapefile
 
@@ -41,7 +42,7 @@ Tracy: no changes, workshop didn't really apply to my daily work
 
 Jorrit: separated the GoMexSI data into a separate GitHub repository; have to spent less time on managing GoMexSI data ; ) . Realized that having an (automated) Import Report is useful. 
 
-What would you change a future similar workshop?
+####What would you change a future similar workshop?
 
 Dupont: I'd like to have a more hands-on workshop covering rglobi, R, and other ways to explore the interaction data. Just like online class, record a video/ screencapture of the lecture. Wiki is not enough.
 
