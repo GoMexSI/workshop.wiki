@@ -54,6 +54,9 @@ Theresa: Should have been longer. Another similar workshop should probably cover
 
 Jim: 5 days would have been better to cover more hands-on, allow more time to ramp up on R. Suggest to create a workbook with problem set, agenda to guide students through it. 
 
+# Next Steps
+
+Jim: organize a second workshop if there's sufficient interest and funding.
 
 
 
