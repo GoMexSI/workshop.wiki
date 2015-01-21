@@ -2,7 +2,7 @@
 Remote, Jorrit will initiate a Skype call to Jim / May.
 
 ### Attendees
-Jim, Dupont, Kalen, Tracy, Theresa, Juan Martinez, Jorrit
+Jim Simons, Cai "Dupont" Xiaopeng, Kalen Rice, Tracy Weatherall, Theresa Mitchell, Juan Martinez, Jorrit Poelen
 
 ### Proposed Agenda
 
@@ -57,7 +57,7 @@ Jim: 5 days would have been better to cover more hands-on, allow more time to ra
 
 # Next Steps
 
-Jim: organize a second workshop (< 30 people) if there's sufficient interest and funding. Possibly include other folks to present and lead.
+Jim: organize a second workshop (< 30 people) if there's sufficient interest and funding. Possibly to include other subject experts to present, lead and participate.
 
 
 
