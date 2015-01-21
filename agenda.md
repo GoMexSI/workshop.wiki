@@ -11,7 +11,7 @@ Attendees: Kalen Rice until 2:50
 
 **11:00-11:50** Revisit and Document GoMexSI Data Management Process 
 
-**13:30-14:15** GoMexSI / GloBI - Overview Session and Q&A (includes remote participants) 
+**13:30-14:15** GoMexSI / GloBI - Overview Session and Q&A (includes remote participants, [slides](http://www.slideshare.net/jhpoelen245/globi-gomexsi-workshop-35go-mexsi-statusupdate)) 
 
 **14:40-15:10** Continue Revisit and Document GoMexSI Data Management Process 
 
