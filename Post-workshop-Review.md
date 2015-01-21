@@ -57,7 +57,7 @@ Jim: 5 days would have been better to cover more hands-on, allow more time to ra
 
 # Next Steps
 
-Jim: organize a second workshop if there's sufficient interest and funding. Possibly include other folks to present and lead.
+Jim: organize a second workshop (< 30 people) if there's sufficient interest and funding. Possibly include other folks to present and lead.
 
 
 
