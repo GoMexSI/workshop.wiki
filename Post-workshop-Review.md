@@ -1,3 +1,5 @@
+### Date
+1300 CST January 21, 2015 
 ### Location
 Remote, Jorrit will initiate a Skype call to Jim / May.
 
