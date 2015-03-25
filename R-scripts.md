@@ -12,7 +12,7 @@ stable version (might not include most recent features)
 install.packages('rglobi')
 ```
 
-### Food of King Mackerel
+### food of king mackerel (_Scomberomorus cavalla_)
 This is an example on how to retrieve king mackerel food items reported by gomexsi:
 
 ```R
