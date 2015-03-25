@@ -2,11 +2,20 @@ This page contains example of R scripts for educational purposes.
 
 ### install rglobi
 
+most recent version (not yet released to CRAN)
 ```R
 install.packages('devtools')
 devtools::install_github('ropensci/rglobi')
-# to install the stable version of rglobi, please use install.packages('rglobi')
 
+stable version (might not include most recent features)
+```R
+install.packages('rglobi')
+```
+
+### Food of King Mackerel
+This is an example on how to retrieve king mackerel food items reported by gomexsi:
+
+```R
 # retrieve all prey of king mackerel (Scomberomorus cavalla)
 # note that the accordingto parameter is support by rglobi versions 0.2.7 and up.
 king_mackerel_food <- rglobi::get_interactions_by_taxa('Scomberomorus cavalla', interactiontype = 'eats', accordingto = 'gomexsi')
