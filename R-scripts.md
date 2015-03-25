@@ -6,6 +6,7 @@ most recent version (not yet released to CRAN)
 ```R
 install.packages('devtools')
 devtools::install_github('ropensci/rglobi')
+```
 
 stable version (might not include most recent features)
 ```R
@@ -23,7 +24,12 @@ king_mackerel_prey_names <- unique(king_mackerel_food$target_taxon_name)
 
 # show first bunch of prey items
 head(king_mackerel_prey_names)
+```
 
+This should result in something like:
+```
+[1] "Anguilliformes" "Actinopterygii" "Teuthida"       "Synodontidae"  
+[5] "Labridae"       "Eucinostomus"
 ```
 
 ### get unique predator taxon count reported by studies shared by gomexsi
