@@ -14,6 +14,12 @@ head(prey)
 
 ```
 
+### get unique predator taxon count reported by studies shared by gomexsi
+
+```R
+rglobi::query('START study = node:studies("*:*") WHERE study.source =~ ".*gomexsi.*" WITH study MATCH study-[:COLLECTED]-predator-[:ATE|PREYS_ON]->prey, predator-[:CLASSIFIED_AS]->predatorTaxon RETURN count(distinct(predatorTaxon.name))')
+```
+
 ### create a heat map (advanced)
 This recreates a version of figures 4 from [Poelen et al. 2014](http://dx.doi.org/10.1016/j.ecoinf.2014.08.005) using a the R script [createDistributionMaps.R](https://gist.github.com/jhpoelen/cbcce87fbd785cc8a1ae).
 
