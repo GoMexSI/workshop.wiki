@@ -3,8 +3,7 @@ This page contains example of R scripts for educational purposes.
 ### install rglobi
 
 ```R
-install.packages('devtools')
-devtools::install_github('ropensci/rglobi')
+install.packages('rglobi')
 
 # retrieve all prey of king mackerel (Scomberomorus cavalla)
 prey <- rglobi::get_prey_of('Scomberomorus cavalla')
