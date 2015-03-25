@@ -3,13 +3,17 @@ This page contains example of R scripts for educational purposes.
 ### install rglobi
 
 ```R
-install.packages('rglobi')
+install.packages('devtools')
+devtools::install_github('ropensci/rglobi')
+# to install the stable version of rglobi, please use install.packages('rglobi')
 
 # retrieve all prey of king mackerel (Scomberomorus cavalla)
-prey <- rglobi::get_prey_of('Scomberomorus cavalla')
+# note that the accordingto parameter is support by rglobi versions 0.2.7 and up.
+king_mackerel_food <- rglobi::get_interactions_by_taxa('Scomberomorus cavalla', interactiontype = 'eats', accordingto = 'gomexsi')
+king_mackerel_prey_names <- unique(king_mackerel_food$target_taxon_name)
 
 # show first bunch of prey items
-head(prey)
+head(king_mackerel_prey_names)
 
 ```
 
